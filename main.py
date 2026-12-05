@@ -6,14 +6,15 @@ from pathlib import Path
 DEFAULT_OUTPUT_DIR = "/output"
 ENTRY_FILENAME = "entry.txt"
 
-RECIPE = """THE NEVER-RUBBERY CHEESE OMELETTE (serves 1)
-You need: 3 eggs, 1 tbsp milk, 1/4 tsp salt, a pinch of black pepper, 10 g butter, 30 g grated cheddar, 1 spring onion (green part, sliced).
-1. Whisk eggs, milk, salt and pepper 30 seconds until no white streaks remain, then rest 5 minutes. Air beaten in now makes it fluffy; cold eggs cook unevenly and toughen.
-2. Heat a 20 cm nonstick pan on medium-low (3 of 10) for 1 minute. Add butter; swirl until it foams but does not brown, 30 seconds.
-3. Pour in the eggs. Wait 10 seconds, then drag a spatula slowly from edges to centre, letting runny egg fill the gaps. Low heat is the secret: high heat makes omelettes rubbery.
-4. After 90 seconds the top looks glossy and just wet. Scatter cheddar and spring onion over one half.
-5. Fold the other half over. Rest 20 seconds, then slide onto a warm plate, where it finishes: golden, soft, never brown.
-Variations: swap cheddar for 30 g feta + 5 halved cherry tomatoes, or whisk in 1 tsp sambal for heat.
+RECIPE = """NEVER-RUBBERY CHEESE OMELETTE (serves 1)
+3 eggs (room temperature), 14 g butter, 1 tsp cold water, 1/4 tsp salt, pinch of pepper, 30 g grated cheddar, 1 spring onion, chopped.
+1. Whisk eggs, water and salt with a fork for 1 minute, till pale. Rest 5 min: the salt must dissolve first.
+2. 20 cm non-stick pan, medium-low heat, 90 seconds. Butter in: foam, not brown. If it browns, lift the pan off 10 seconds.
+3. Eggs in. After 10 seconds, drag set edges to the centre, tilting so raw egg flows underneath, for 90 seconds.
+4. Top set at edges, still glossy: cheddar and spring onion on one half.
+5. Fold, slide onto a warm plate, rest 30 seconds. Leftover heat finishes it: soft, golden, never rubbery.
+Variations: (1) Western: swap cheese for 2 tbsp diced pepper and onion, pre-cooked and drained. (2) Souffle-light: whisk 1 white to soft peaks, fold through at step 1.
+Fluffy tips: low heat the whole way; off the heat while the top still shines; salt in the bowl, never at the table.
 """
 
 
